@@ -1,5 +1,7 @@
 [Sketches of Wirefram](https://www.figma.com/file/IfuHx63uL8N3ylhUASggDj/Untitled?node-id=0%3A1)
 ---
+[db diagram](https://drawsql.app/flavorgram/diagrams/hypegeek)
+---
 ## Project Description
 
 HypeGeek is THE site for sneaker heads to get all the info they need on their favorite pair of shoes or to find out what shoes are trending1!
