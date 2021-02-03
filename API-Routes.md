@@ -9,7 +9,7 @@
 ---
 - make api call through Sneaker-Api to search shoe and send a response of an object the exact same as the home route 
 
-## /sneaker/find/:styleID [“GET”]
+## /sneaker/info/:styleID [“GET”]
 ---
 - Make api call through Sneaker-Api to search pricing info on shoe through the styleID
 - Response object containing 
