@@ -1,15 +1,15 @@
 # Planned Routes
 
-## /home [“GET”]
+## /sneaker/home [“GET”]
 ---
 - gonna use Sneaker-Api “trending” function to return an object of shoes
 - Use info like Thumbnail, StyleID, Lowest Price and name of shoe to generate a couple shoes on landing page
 
-## /search/:sneaker [“GET”]
+## /sneaker/search/:sneaker [“GET”]
 ---
 - make api call through Sneaker-Api to search shoe and send a response of an object the exact same as the home route 
 
-## /sneaker/:styleID [“GET”]
+## /sneaker/find/:styleID [“GET”]
 ---
 - Make api call through Sneaker-Api to search pricing info on shoe through the styleID
 - Response object containing 
