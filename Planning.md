@@ -26,6 +26,7 @@ Through HypeGeek sneaker heads can find the cheapest price on a particular size 
 - Sequelize
 - PostgresSQL
 - CSS
+- Styled Components
 
 ## stretch goals
 
