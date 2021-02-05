@@ -28,6 +28,7 @@ Through HypeGeek sneaker heads can find the cheapest price on a particular size 
 - CSS
 - Styled Components
 - react icons
+- Material UI
 
 ## stretch goals
 
